@@ -1,0 +1,5 @@
+odoo_version: '16.0'
+postgres_version: '14.15'
+source_commit: a4e0baf1125df5769beb44c51e7ae41005066c60
+synced_at: '2026-08-16T06:01:51Z'
+modules: []
